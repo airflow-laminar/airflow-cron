@@ -29,7 +29,7 @@ classifiers = [
 ]
 
 dependencies = [
-    "airflow-pydantic>=1.7.0,<1.8",
+    "airflow-pydantic>=1.7.0,<1.9",
     "cron-pydantic>=0.1,<0.2",
 ]
 
@@ -50,7 +50,7 @@ develop = [
     "ty",
     "uv",
     "wheel",
-    "airflow-pydantic>=1.7.0,<1.8",
+    "airflow-pydantic>=1.7.0,<1.9",
     "cron-pydantic>=0.1,<0.2",
 ]
 airflow = [
